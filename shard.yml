@@ -19,8 +19,8 @@ dependencies:
     github: wyhaines/csuuid.cr
     version: ~> 1.1
   protobuf:
-    github: jeromegn/protobuf.cr
-    version: ~> 2.3
+    github: miry/protobuf.cr
+    branch: master
 
 development_dependencies:
   ameba:
